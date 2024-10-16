@@ -1,5 +1,5 @@
 | Command                           | Desc                                                                                                                                                                                                              |
-| -------- | ------------------------------- |
+| ------------ | --------------------------- |
 | `/lands`                          | Open the menu                                                                                                                                                                                                     |
 | `/lands help [page]`              | Display command usages of Lands                                                                                                                                                                                   |
 | `/lands claim`                    | Claim chunks                                                                                                                                                                                                      |
