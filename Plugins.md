@@ -7,3 +7,5 @@
 [Brewery](https://breweryx.breweryteam.dev/)
 
 [ChestShop](https://modrinth.com/plugin/chestshop)
+
+[Essentials](https://essentialsx.net/commands)
